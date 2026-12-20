@@ -1,0 +1,86 @@
+Configuration: Sparsity=?, Epochs=?
+Weather Causal Probability Relationships
+=====================================
+
+Adjacency Matrix:
+  Humidit AirPre Tempera WindSp WindDi    Rain
+Humidit   0.000   0.145   0.231   0.163   0.169   0.391
+AirPre   0.138   0.000   0.222   0.160   0.158   0.458
+Tempera   0.374   0.217   0.000   0.144   0.126   0.354
+WindSp   0.145   0.143   0.139   0.000   0.135   0.140
+WindDi   0.145   0.143   0.149   0.131   0.000   0.160
+   Rain   0.131   0.143   0.142   0.141   0.139   0.000
+
+
+Interpretation:
+An entry (i,j) represents the probability that variable i causes variable j
+Higher values indicate stronger causal relationships
+
+Causal relationships by probability strength:
+- Air Pressure → Rain (probability: 0.458)
+- Humidity → Rain (probability: 0.391)
+- Temperature → Humidity (probability: 0.374)
+- Temperature → Rain (probability: 0.354)
+- Humidity → Temperature (probability: 0.231)
+- Air Pressure → Temperature (probability: 0.222)
+- Temperature → Air Pressure (probability: 0.217)
+- Humidity → Wind Direction (probability: 0.169)
+- Humidity → Wind Speed (probability: 0.163)
+- Air Pressure → Wind Speed (probability: 0.160)
+- Wind Direction → Rain (probability: 0.160)
+- Air Pressure → Wind Direction (probability: 0.158)
+- Wind Direction → Temperature (probability: 0.149)
+- Wind Direction → Humidity (probability: 0.145)
+- Wind Speed → Humidity (probability: 0.145)
+- Humidity → Air Pressure (probability: 0.145)
+- Temperature → Wind Speed (probability: 0.144)
+- Wind Speed → Air Pressure (probability: 0.143)
+- Wind Direction → Air Pressure (probability: 0.143)
+- Rain → Air Pressure (probability: 0.143)
+- Rain → Temperature (probability: 0.142)
+- Rain → Wind Speed (probability: 0.141)
+- Wind Speed → Rain (probability: 0.140)
+- Wind Speed → Temperature (probability: 0.139)
+- Rain → Wind Direction (probability: 0.139)
+- Air Pressure → Humidity (probability: 0.138)
+- Wind Speed → Wind Direction (probability: 0.135)
+- Wind Direction → Wind Speed (probability: 0.131)
+- Rain → Humidity (probability: 0.131)
+- Temperature → Wind Direction (probability: 0.126)
+
+Strength categorization:
+Strong (prob > 0.7):
+
+Moderate (0.3 < prob ≤ 0.7):
+- Air Pressure → Rain (probability: 0.458)
+- Humidity → Rain (probability: 0.391)
+- Temperature → Humidity (probability: 0.374)
+- Temperature → Rain (probability: 0.354)
+
+Weak (0.01 < prob ≤ 0.3):
+- Humidity → Temperature (probability: 0.231)
+- Air Pressure → Temperature (probability: 0.222)
+- Temperature → Air Pressure (probability: 0.217)
+- Humidity → Wind Direction (probability: 0.169)
+- Humidity → Wind Speed (probability: 0.163)
+- Air Pressure → Wind Speed (probability: 0.160)
+- Wind Direction → Rain (probability: 0.160)
+- Air Pressure → Wind Direction (probability: 0.158)
+- Wind Direction → Temperature (probability: 0.149)
+- Wind Direction → Humidity (probability: 0.145)
+- Wind Speed → Humidity (probability: 0.145)
+- Humidity → Air Pressure (probability: 0.145)
+- Temperature → Wind Speed (probability: 0.144)
+- Wind Speed → Air Pressure (probability: 0.143)
+- Wind Direction → Air Pressure (probability: 0.143)
+- Rain → Air Pressure (probability: 0.143)
+- Rain → Temperature (probability: 0.142)
+- Rain → Wind Speed (probability: 0.141)
+- Wind Speed → Rain (probability: 0.140)
+- Wind Speed → Temperature (probability: 0.139)
+- Rain → Wind Direction (probability: 0.139)
+- Air Pressure → Humidity (probability: 0.138)
+- Wind Speed → Wind Direction (probability: 0.135)
+- Wind Direction → Wind Speed (probability: 0.131)
+- Rain → Humidity (probability: 0.131)
+- Temperature → Wind Direction (probability: 0.126)

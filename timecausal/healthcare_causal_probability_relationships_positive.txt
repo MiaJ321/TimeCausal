@@ -1,0 +1,111 @@
+Configuration: Sparsity=15, Epochs=300
+Healthcare Causal Probability Relationships
+=====================================
+
+Adjacency Matrix:
+  total_s total_a total_b pos_rat  a_rate  b_rate   Label
+total_s   0.000   0.289   0.294   0.289   0.288   0.293   0.285
+total_a   0.288   0.000   0.291   0.292   0.503   0.290   0.285
+total_b   0.289   0.289   0.000   0.287   0.291   0.501   0.284
+pos_rat   0.288   0.291   0.294   0.000   0.288   0.293   0.740
+ a_rate   0.293   0.296   0.287   0.450   0.000   0.288   0.284
+ b_rate   0.288   0.293   0.288   0.286   0.293   0.000   0.291
+  Label   0.103   0.103   0.109   0.104   0.107   0.106   0.000
+
+
+Interpretation:
+An entry (i,j) represents the probability that variable i causes variable j
+Higher values indicate stronger causal relationships
+
+Causal relationships by probability strength:
+- pos_rate → Label (probability: 0.740)
+- total_a → a_rate (probability: 0.503)
+- total_b → b_rate (probability: 0.501)
+- a_rate → pos_rate (probability: 0.450)
+- a_rate → total_a (probability: 0.296)
+- pos_rate → total_b (probability: 0.294)
+- total_specimens → total_b (probability: 0.294)
+- a_rate → total_specimens (probability: 0.293)
+- total_specimens → b_rate (probability: 0.293)
+- pos_rate → b_rate (probability: 0.293)
+- b_rate → a_rate (probability: 0.293)
+- b_rate → total_a (probability: 0.293)
+- total_a → pos_rate (probability: 0.292)
+- pos_rate → total_a (probability: 0.291)
+- total_b → a_rate (probability: 0.291)
+- total_a → total_b (probability: 0.291)
+- b_rate → Label (probability: 0.291)
+- total_a → b_rate (probability: 0.290)
+- total_b → total_specimens (probability: 0.289)
+- total_specimens → pos_rate (probability: 0.289)
+- total_specimens → total_a (probability: 0.289)
+- total_b → total_a (probability: 0.289)
+- total_a → total_specimens (probability: 0.288)
+- a_rate → b_rate (probability: 0.288)
+- b_rate → total_b (probability: 0.288)
+- pos_rate → total_specimens (probability: 0.288)
+- pos_rate → a_rate (probability: 0.288)
+- b_rate → total_specimens (probability: 0.288)
+- total_specimens → a_rate (probability: 0.288)
+- total_b → pos_rate (probability: 0.287)
+- a_rate → total_b (probability: 0.287)
+- b_rate → pos_rate (probability: 0.286)
+- total_specimens → Label (probability: 0.285)
+- total_a → Label (probability: 0.285)
+- total_b → Label (probability: 0.284)
+- a_rate → Label (probability: 0.284)
+- Label → total_b (probability: 0.109)
+- Label → a_rate (probability: 0.107)
+- Label → b_rate (probability: 0.106)
+- Label → pos_rate (probability: 0.104)
+- Label → total_a (probability: 0.103)
+- Label → total_specimens (probability: 0.103)
+
+Strength categorization:
+Strong (prob > 0.7):
+- pos_rate → Label (probability: 0.740)
+
+Moderate (0.3 < prob ≤ 0.7):
+- total_a → a_rate (probability: 0.503)
+- total_b → b_rate (probability: 0.501)
+- a_rate → pos_rate (probability: 0.450)
+
+Weak (0.01 < prob ≤ 0.3):
+- a_rate → total_a (probability: 0.296)
+- pos_rate → total_b (probability: 0.294)
+- total_specimens → total_b (probability: 0.294)
+- a_rate → total_specimens (probability: 0.293)
+- total_specimens → b_rate (probability: 0.293)
+- pos_rate → b_rate (probability: 0.293)
+- b_rate → a_rate (probability: 0.293)
+- b_rate → total_a (probability: 0.293)
+- total_a → pos_rate (probability: 0.292)
+- pos_rate → total_a (probability: 0.291)
+- total_b → a_rate (probability: 0.291)
+- total_a → total_b (probability: 0.291)
+- b_rate → Label (probability: 0.291)
+- total_a → b_rate (probability: 0.290)
+- total_b → total_specimens (probability: 0.289)
+- total_specimens → pos_rate (probability: 0.289)
+- total_specimens → total_a (probability: 0.289)
+- total_b → total_a (probability: 0.289)
+- total_a → total_specimens (probability: 0.288)
+- a_rate → b_rate (probability: 0.288)
+- b_rate → total_b (probability: 0.288)
+- pos_rate → total_specimens (probability: 0.288)
+- pos_rate → a_rate (probability: 0.288)
+- b_rate → total_specimens (probability: 0.288)
+- total_specimens → a_rate (probability: 0.288)
+- total_b → pos_rate (probability: 0.287)
+- a_rate → total_b (probability: 0.287)
+- b_rate → pos_rate (probability: 0.286)
+- total_specimens → Label (probability: 0.285)
+- total_a → Label (probability: 0.285)
+- total_b → Label (probability: 0.284)
+- a_rate → Label (probability: 0.284)
+- Label → total_b (probability: 0.109)
+- Label → a_rate (probability: 0.107)
+- Label → b_rate (probability: 0.106)
+- Label → pos_rate (probability: 0.104)
+- Label → total_a (probability: 0.103)
+- Label → total_specimens (probability: 0.103)
